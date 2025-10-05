@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/homebook-toolkit-slice/static/css/main.f855e6bc.css",
+    "main.js": "/homebook-toolkit-slice/static/js/main.26e5b8a3.js",
+    "index.html": "/homebook-toolkit-slice/index.html",
+    "main.f855e6bc.css.map": "/homebook-toolkit-slice/static/css/main.f855e6bc.css.map",
+    "main.26e5b8a3.js.map": "/homebook-toolkit-slice/static/js/main.26e5b8a3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.26e5b8a3.js"
+  ]
+}
